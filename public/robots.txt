@@ -1,0 +1,3 @@
+# Soubor pro vyhledávače - povoluje indexaci celého webu
+User-agent: *
+Allow: /
